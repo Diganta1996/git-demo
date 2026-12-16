@@ -2,3 +2,4 @@ added file
 I am back in dev
 want to try unstage 1
 git new hp pc
+Every thing will be fine
