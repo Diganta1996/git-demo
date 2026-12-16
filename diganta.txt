@@ -1,3 +1,5 @@
 added file
-I want to try bebasing
-I want to try rebasing again
+I am back in dev
+want to try unstage 1
+git new hp pc
+Every thing will be fine
