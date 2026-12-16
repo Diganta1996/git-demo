@@ -3,3 +3,4 @@ I am back in dev
 want to try unstage 1
 git new hp pc
 Everything will be fine
+My peer has updated this changes
